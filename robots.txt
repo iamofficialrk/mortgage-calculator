@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://mortgage-calculator.mortgagecalculator.workers.dev/sitemap.xml
