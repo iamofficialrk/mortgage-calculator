@@ -1,5 +1,4 @@
 
-<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://mortgage-calculator.mortgagecalculator.workers.dev/</loc>
@@ -22,8 +21,7 @@
   <url>
     <loc>https://mortgage-calculator.mortgagecalculator.workers.dev/usa-mortgage-guide.html</loc>
   </url>
-    <url>
+  <url>
     <loc>https://mortgage-calculator.mortgagecalculator.workers.dev/india-home-loan-emi-guide.html</loc>
-    
   </url>
 </urlset>
