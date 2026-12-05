@@ -90,7 +90,27 @@ main{max-width:1180px;margin:-34px auto 0;padding:0 22px 55px;position:relative}
 
 
 </main>
-<footer class="footer"><div class="footer-inner"><div><strong>⌂ Mortgage Calculator</strong><br><small>Calculate Your Mortgage. Plan Your Future.</small></div><div>Free mortgage estimate tool · Independent calculator</div><div>© <span id="year"></span> Mortgage Calculator</div></div></footer>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div>
+      <strong>⌂ Mortgage Calculator</strong><br>
+      <small>Calculate Your Mortgage. Plan Your Future.</small>
+    </div>
+
+    <div>Free mortgage estimate tool · Independent calculator</div>
+
+    <div class="footer-links">
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms</a>
+      <a href="disclaimer.html">Disclaimer</a>
+    </div>
+
+    <div>© <span id="year"></span> Mortgage Calculator</div>
+  </div>
+</footer>
 <script>
 const $=id=>document.getElementById(id),ids=['price','down','rate','term','tax','insurance','hoa','pmi','extra','currency'];let downPct=false,last={};const colors=['#315be8','#13845f','#efa53c','#8b65d4','#df6a79','#58a6b4'];const val=id=>Math.max(0,Number($(id).value)||0);const money=x=>new Intl.NumberFormat(undefined,{style:'currency',currency:$('currency').value,maximumFractionDigits:0}).format(Number.isFinite(x)?x:0);
 function mode(p){let price=val('price'),d=val('down');downPct=p;$('amountMode').classList.toggle('active',!p);$('percentMode').classList.toggle('active',p);$('down').value=p?(price?d/price*100:0):price*d/100;render()}
